@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+.navegacion {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.navegacion img {
+    width: 80px;
+    height: auto;
+    margin-left: 20px;
+    background-color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.navegacion ul {
+    display: flex;
+    list-style: none;
+}
+
+.navegacion ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.2em;
+}
+
+.navegacion ul li a:hover {
+    color: #cb96e4;
+}
+
+.carrito {
+    color: white;
+    font-size: 1.5em;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.carrito:hover {
+    color: #cb96e4;
+}
+
+
+main {
+    flex: 1; 
+    padding: 20px;
+    margin-top: 130px; 
+}
+
+main .carousel {
+    margin: auto;
+    margin-bottom: 5rem;
+    width: 50%;
+    height: 300px;
+}
+
+div .d-block {
+    background-color: #ccc;
+    width: 20px;
+    height: 350px;
+    object-fit: cover;
+}
+
+.catalogo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.principal {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.productos {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    background: white;
+    box-shadow: 5px 15px 14px rgb(78, 78, 78);
+}
+
+.productos img {
+    width: 250px;
+    height: auto;
+}
+
+.productos button {
+    padding: 1rem;
+    width: 100%;
+    background-color: #cb96e4;
+    border: none;
+    outline: none;
+    color: #ffff;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.productos button:hover{
+    background-color: #af77c9;
+    transition: all .3s;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #cb96e4;
+}
+
+
+
