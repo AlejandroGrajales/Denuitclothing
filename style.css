@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #000;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 120px;
+    width: 100%;
+    padding: 5px 10%;
+    position: fixed;
+    overflow: visible;
+    z-index: 999;
+    margin-bottom: 2rem;
+}
+
+.header .logo {
+    cursor: pointer;
+    margin-right: auto;
+}
+
+.header .logo:hover {
+    transform: scale(1.2);
+}
+
+.header .logo img {
+    height: 90px;
+    width: auto;
+    border-radius: 50px;
+}
+
+.header .nav-links {
+    list-style: none;
+
+}
+
+.header .nav-links li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+.header .nav-links li:hover {
+    transform: scale(1.1);
+}
+
+.header .nav-links a {
+    font-size: 700;
+    color: #fff;
+    text-decoration: none;
+}
+
+.header .nav-links li a:hover {
+    color: #cb96e4;
+}
+
+.header .btn .carrito {
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+    margin-left: 50px;
+}
+
+.header .btn .carrito:hover {
+    transform: scale(1.2);
+}
+
+.nav-card li {
+    list-style: none;
+    padding: 1rem;
+    font-size: bold;
+    color: #000;
+}
+
+.header .btn .carrito i:hover > .buy-card {
+    min-width: 400px;
+    height: 400px;
+    position: absolute;
+    right: 0;
+    background-color: #fff;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 5px 6px rgb(78, 78, 78);
+}
+
+.header .btn .carrito i:hover .nav-card {
+    font-size:  1.4rem;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 10px 0 10px;
+    border-bottom: solid thin #e1e1e1;
+}
+
+.header .btn .carrito i:hover .buy-card > button {
+    display: block;
+    width: 90%;
+    padding: 1rem;
+    margin: 10px auto;
+    background-color: #cb96e4;
+    border: solid thin #e1e1e1;
+    color: #fff;
+    cursor: pointer;
+}
+
+.header .btn .carrito i:hover .buy-card > button:hover {
+    background-color: #af77c9;
+    transition: all 0.3s;
+}
+
+.header .btn .carrito button {
+    display: none;
+}
+
+.nav-card {
+    display: none;
+}
+/* .navbar{
+    width: 100%;
+    height: 120px;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    overflow: hidden;
+    z-index: 999;
+    margin-bottom: 2rem;
+    padding: 0 40px;
+}
+
+.navbar h1 {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: bold;  
+    margin: 0;
+    cursor: pointer;
+}
+
+.collapse {
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+}
+
+.navbar ul li {
+    padding: 0 15px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.2rem;
+    padding: 0 18px;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #cb96e4;
+}
+
+.carrito {
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+} */
+
+
+main {
+    flex: 1; 
+    padding: 20px;
+    margin-top: 130px; 
+}
+
+main {
+    flex: 1; 
+    padding: 20px;
+    margin-top: 130px; 
+}
+
+main .carousel {
+    margin: auto;
+    margin-bottom: 5rem;
+    width: 50%;
+    height: 300px;
+}
+
+div .d-block {
+    background-color: #ccc;
+    width: 200px;
+    height: 350px;
+    object-fit: cover;
+}
+
+.catalogo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.principal {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.productos {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    background: white;
+    box-shadow: 5px 15px 14px rgb(78, 78, 78);
+}
+
+.productos img {
+    width: 250px;
+    height: auto;
+}
+
+.productos button {
+    padding: 1rem;
+    width: 100%;
+    background-color: #cb96e4;
+    border: none;
+    outline: none;
+    color: #ffff;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.productos button:hover{
+    background-color: #af77c9;
+    transition: all .3s;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #cb96e4;
+}
+
+
+
