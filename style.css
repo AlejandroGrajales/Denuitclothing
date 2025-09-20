@@ -99,6 +99,7 @@ body {
     justify-content: space-between;
     margin: 0 10px 0 10px;
     border-bottom: solid thin #e1e1e1;
+    font-family: arial,sans-serif;
 }
 
 .header .btn .carrito i:hover .buy-card > button {
@@ -110,6 +111,7 @@ body {
     border: solid thin #e1e1e1;
     color: #fff;
     cursor: pointer;
+    font-family: arial,sans-serif;
 }
 
 .header .btn .carrito i:hover .buy-card > button:hover {
@@ -233,21 +235,22 @@ div .d-block {
     height: auto;
 }
 
-.productos button {
+.productos .btn-primary {
     padding: 1rem;
-    width: 100%;
+    width: 70%;
     background-color: #cb96e4;
     border: none;
     outline: none;
-    color: #ffff;
+    color: #ffffff;
     font-size: 1.1rem;
-    border-radius: 5px;
+    border-radius: 20px;
     cursor: pointer;
     margin-bottom: 5px;
 }
 
 .productos button:hover{
     background-color: #af77c9;
+    transform: scale(1.1);
     transition: all .3s;
 }
 
